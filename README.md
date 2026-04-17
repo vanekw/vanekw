@@ -1,16 +1,29 @@
-## Hi there 👋
+## Привет, я Иван 👋
 
-<!--
-**vanekw/vanekw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tech Lead · Senior Python Backend Developer**  
+Москва · удалёнка · 5+ лет опыта
 
-Here are some ideas to get you started:
+```python
+me = {
+  "role": "Tech Lead / Senior Python Backend Developer",
+  "focus": ["микросервисы", "высокие нагрузки", "K8s", "CI/CD"],
+  "currently": "SaaS-платформа для Telegram-маркетинга (7 микросервисов)",
+}
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Достижения
+- **1000 ботов → 1 Pod** (~250 MB RAM) — мультиботная архитектура с BotRegistry
+- **1400 → 210 мс** — ускорение API через async SQLAlchemy + индексы
+- **25 msg/s** — Celery-рассылки с Redis token bucket, нулевая потеря сообщений
+- **40 → 4 мин** — деплой через GitLab CI/CD pipeline
+
+## Стек
+`Python` `FastAPI` `Aiogram 3` `Celery` `SQLAlchemy 2` `PostgreSQL` `Redis`  
+`Docker` `Kubernetes` `Terraform` `HashiCorp Vault` `Nginx`  
+`Prometheus` `Grafana` `Loki` `Sentry` `structlog` `GitLab CI`
+
+## Опыт
+- **Tech Lead** — Telegram Bot Platform (2023 — н.в.)
+- **Middle Python Developer** — DigitalLab (2020 — 2023)
+
+📬 vanek74848@gmail.com · 🇬🇧 English B1
